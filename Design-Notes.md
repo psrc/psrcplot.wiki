@@ -1,12 +1,15 @@
 2/3/2023
 # Final Design
 
-Static bar chart 
+Static column chart 
 - Image from 1:06 from Mike. Unlike image, keep x axis labels, remove the legend.
 <img width="416" alt="image" src="https://user-images.githubusercontent.com/17414750/216717852-86944a81-b666-4d7c-b337-50b87503414a.png">
 
 - If `year` variable are added to example above, keep x axis labels and include the legend (based on years)
 - No grid lines no numeric axis labels b/c data labels exist
+
+Static/interactive bar chart
+- axis labels should **not** be wrapped
 
 Line chart
 - always have axis labels
