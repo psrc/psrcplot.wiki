@@ -9,6 +9,8 @@ When you are ready to check in code:
 
 1. Run devtools::test(). This will test that your local outputs look as expected. Review the outputs in the test window, and confirm or deny, make fixes to code.
 
+  Some of the
+
 2. Run devtools::check(). This will check more things in your code, for example library conflicts, or documentation problems. Once you have fixed things, you are ready for:
 
 3. pkgdown::build_site_github_pages(). This will be the code and the documentation. Then push to github on the branch where you are working.
