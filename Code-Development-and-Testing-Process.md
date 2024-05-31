@@ -6,7 +6,6 @@ When working on the next release, work on the development branch for it : for ex
 
 When you are ready to check in code:
 
-
 1. Run devtools::test(). This will test that your local outputs look as expected. Review the outputs in the test window, and confirm or deny, make fixes to code.
 
     Some (or most?) of the tests are comparisons of sample test plots against stored snapshots of the same plots generated on some previous date.  These use the *vdiffr* package, which allows you to [step through](Resolving-differences-in-test-plot-snapshots) any plots that have differences.  
